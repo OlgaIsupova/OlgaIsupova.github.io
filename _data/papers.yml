@@ -8,7 +8,7 @@
         - Xiaomin Lin
         - Aadi Palnitkar
         - Arjun Suresh
-        - **Olga Isupova**
+        - "**Olga Isupova**"
         - Daniel Rubenstein
         - John Yiannis Aloimonos
       where: Scientific Reports
@@ -29,7 +29,7 @@
       title: 'AI-Powered Conservation: Using Deep Learning and Satellite Imagery to Monitor African Elephant Populations'
       authors:
         - Isla Duporge
-        - Olga Isupova
+        - "**Olga Isupova**"
       where: Women in Engineering and Science
       links:
         - SpringerNature:
@@ -39,7 +39,7 @@
       title: 'Improving Deep Ensembles by Estimating Confusion Matrices'
       authors: 
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Steven Reece
         - Brooke D Simmons
       where: arXiv
@@ -55,7 +55,7 @@
       title: 'Bayesian Detector Combination for Object Detection with Crowdsourced Annotations'
       authors:
         - Zhi Qin Tan
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Gustavo Carneiro
         - Xiatian Zhu
         - Yunpeng Li
@@ -79,7 +79,7 @@
       authors:
         - Edward Clark
         - Alan Hunter
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Marcus Donnelly
       where: 7th Underwater Acoustics Conference and Exhibition, UACE 2023
       links: 
@@ -96,7 +96,7 @@
       authors:
         - Edward Clark
         - Alan Hunter
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Marcus Donnelly
       where: Meetings on Acoustics ICUA2022
       links:
@@ -112,7 +112,7 @@
         - Sarah Skeoch
         - Jennifer Humphreys
         - John Pauling
-        - Olga Isupova 
+        - "**Olga Isupova**" 
         - Anita Mcgrogan
         - Julia Snowball
         - Sandipan Roy
@@ -129,7 +129,7 @@
       title: 'Disaster mapping from satellites: damage detection with crowdsourced point labels --- Oral'
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Brooke D Simmons
         - Steven Reece
       where: NeurIPS 2021 Artificial Intelligence for Humanitarian Assistance and Disaster Response Workshop (AI + HADR)
@@ -141,7 +141,7 @@
       title: 'Using very‐high‐resolution satellite imagery and deep learning to detect and count African elephants in heterogeneous landscapes'
       authors:
         - Isla Duporge
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Steven Reece
         - David W. Macdonald
         - Tiejun Wang
@@ -159,7 +159,7 @@
         - Allen G. Hart
         - Kevin R. Olding
         - A. M. G. Cox
-        - Olga Isupova
+        - "**Olga Isupova**"
         - J. H. P. Dawes
       where: Submitted for publication
       links:
@@ -174,7 +174,7 @@
       title: 'Mining and tailings dam detection in satellite imagery using deep learning'
       authors:
         - Remis Balaniuk
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Steven Reece
       where: Sensors
       links:
@@ -188,7 +188,7 @@
     - ukalliance:
       title: 'Rapid post disaster damage mapping with satellite imagery, citizen scientists and machine learning'
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Brooke Simmons
         - Steven Reece
@@ -198,7 +198,7 @@
       title: 'Baysian neural networks for sparse coding'
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: International Conference on Acoustics, Speech, and Signal Processing (ICASSP)
       links: 
@@ -212,7 +212,7 @@
     - egu:
       title: 'Disaster response: Leveraging wide area earth observation with machine learning'
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Brooke Simmons
         - Steven Reece
@@ -224,7 +224,7 @@
     - ml4d:
       title: 'BCCNet: Bayesian classifier combination neural network --- Best paper award'
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Yunpeng Li
         - Danil Kuzin
         - Stephen J Roberts
@@ -242,7 +242,7 @@
     - DPHDPHMM:
       title: Discovering dynamic topic transitions in topic models
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Lyudmila Mihaylova
       where: NeurIPS 2018 All of Bayesian Nonparametrics (Especially the Useful Bits) Workshop
@@ -255,7 +255,7 @@
       title: Uncertainty propagation in neural networks for sparse coding
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: NeurIPS 2018 Bayesian Deep Learning Workshop 
       links:
@@ -267,7 +267,7 @@
       title: Spatio-temporal structured sparse regression with hierarchical Gaussian process priors
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: IEEE Transactions on Signal Processing
       links:
@@ -286,7 +286,7 @@
       authors:
         - Danil Kuzin
         - Le Yang
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: 21st International Conference on Information Fusion (Fusion)
       links:
@@ -303,7 +303,7 @@
     - mctm:
       title: Learning methods for dynamic topic modeling in automated behaviour analysis
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Lyudmila Mihaylova
       year: 2018
@@ -326,7 +326,7 @@
       title: Autonomous flame detection in videos with a Dirichlet process Gaussian mixture color model
       authors:
         - Zhenglin Li
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
         - Lucile Rossi
       where: IEEE Transactions on Industrial Informatics
@@ -340,7 +340,7 @@
       authors:
         - Ruilong Chen
         - Matthew Hawes
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
         - Hao Zhu
       where: 20th International Conference on Information Fusion (Fusion)
@@ -356,7 +356,7 @@
       title: Structured sparse modelling with hierarchical GP
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: Signal Processing with Adaptive Sparse Structured Representations (SPARS) workshop
       links:
@@ -371,7 +371,7 @@
       title: Autonomous flame detection in video based on saliency analysis and optical flow
       authors:
         - Zhenglin Li
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
         - Lucile Rossi
       where: IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems
@@ -386,7 +386,7 @@
     - dynamic_hdp:
       title: Dynamic hierarchical Dirichlet process for abnormal behaviour detection in video
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Lyudmila Mihaylova
       where: 19th International Conference on Information Fusion (Fusion)
@@ -404,7 +404,7 @@
     - dynamic_hdp_workshop:
       title: Anomaly detection in video with Bayesian nonparametrics 
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Lyudmila Mihaylova
       where: ICML Anomaly Detection Workshop
@@ -420,7 +420,7 @@
       title: Compressive sensing approaches for autonomous object detection in video sequences
       authors:
         - Danil Kuzin
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Lyudmila Mihaylova
       where: 10th Workshop on Sensor Data Fusion&#58; Trends, Solutions, Applications (SDF)
       links:
@@ -434,7 +434,7 @@
     - em_mctm:
       title: An expectation maximisation algorithm for behaviour analysis in video
       authors:
-        - Olga Isupova
+        - "**Olga Isupova**"
         - Danil Kuzin
         - Lyudmila Mihaylova
         - Garik Markarian
